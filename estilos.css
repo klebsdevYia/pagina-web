@@ -1,0 +1,70 @@
+:root {
+  --cor-primaria: #1f5c6b;
+  --cor-secundaria: #e9723d;
+  --cor-fundo-suave: #f7f9fa;
+  --cor-texto: #1e293b;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--cor-texto);
+  background-color: var(--cor-fundo-suave);
+}
+
+/* CORREÇÃO: Aplicação das variáveis de cor nos botões e abas ativas do Bootstrap */
+.nav-pills .nav-link.active,
+.btn-primary {
+  background-color: var(--cor-primaria);
+  border-color: var(--cor-primaria);
+}
+
+.nav-pills .nav-link {
+  color: var(--cor-primaria);
+}
+
+.img-carrossel {
+  height: 420px;
+  object-fit: cover;
+}
+
+/* CORREÇÃO: Padroniza o tamanho das imagens nos cards de produtos */
+.img-produto {
+  height: 220px;
+  object-fit: contain;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+.legenda-carrossel {
+  background-color: rgba(15, 23, 42, 0.72);
+  border-radius: 10px;
+  padding: 12px 20px;
+}
+
+.card-destaque {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+}
+
+.card-destaque:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
+}
+
+
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid var(--cor-secundaria);
+  outline-offset: 2px;
+}
+
+@media screen and (max-width: 640px) {
+  .img-carrossel {
+    height: 240px;
+  }
+}

@@ -1,85 +1,127 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8">
-        <title> Produtos - PetShop Patinhas do Sul</title>
-    </head>
-    <body>
-        <header>
-            <h1>É bom ter você aqui na Patinhas do Sul! </h1>
-            <nav>
-                <ul>
-                    <li><a href="index.html">Página Inicial</a></li>
-                    <li><a href="produtos.html">Produtos</a></li>
-                    <li><a href="ajuda.html">Ajuda</a></li>
-                    <li><a href="servicos.html">Serviços</a></li>
-                </ul>
-            </nav>
-        </header>
+<head>
+  <meta charset="UTF-8" />
+  <!-- CORREÇÃO: Adicionada meta tag viewport para responsividade -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Produtos - PetShop Patinhas do Sul</title>
+  <!-- CORREÇÃO (Fase 2): Inclusão do Bootstrap e do CSS próprio -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp"
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
+  <a href="#conteudo-principal" class="visually-hidden-focusable btn btn-warning m-2">
+    Pular para o conteúdo principal
+  </a>
 
-<main>
-    <section>
-        <h2> Acessórios</h2>
-
-        <article>
-            <h3> Coleira Peitoral Ajustável</h3>
-            <img src="imagens/coleira.jpg" alt="Coleira Peitoral nylon ajustável para cães.">
-            <p>Peitoral ergonômico em nylon resistente com engate rápido para passeios diários.</p>
-            <p>Preço: R$ 69,90</p>
-        </article>
-
-        <article>
-            <h3>Brinquedo Mordedor Corda</h3>
-            <img src="imagens/mordedor.jpg" alt="Brinquedo mordedor corda trançada para cães.">
-            <p>Corda trançada de algodão para entretenimento e auxílio na higiene bucal.</p>
-            <p>Preço: R$29,90</p>
-        </article>
-    </section>
-
-    <section>
-        <h2>Rações</h2>
-        <article>
-            <h3> Ração Não Perecível Cães Adultos (10,1Kg)</h3>
-            <img src="imagens/dogfood.jpg" alt="Embalagem de ração para cães adultos">
-            <p>Alimento completo não perecível formulado para manutenção diária de cães adultos.</p>
-            <p>Preço: R$159,90</p>
-        </article>
-
-        <article>
-            <h3>Ração Gatos Adultos (3Kg)</h3>
-            <img src="imagens/gatofood.jpg" alt="Embalagem de ração para gatos adultos">
-            <p>Alimento completo não perecível para gatos castrados.</p>
-            <p>Preço: R$79,90</p>
-        </article>
-    </section>
-
-    <section>
-        <h2>Produtos de Higiene e Limpeza</h2>
-        <article>
-            <h3>Tapete Higiênico Absorvente (30 unidades)</h3>
-            <img src="imagens/tapete.jpg" alt="Pacote de tapetes higiênicos absorventes para pet">
-            <p>Tapetes descartáveis com barreiras antivazamento e alta absorção para ambientes internos.</p>
-            <p>Preço: R$55,50</p>
-        </article>
-
-        <article>
-            <h3>Shampoo Neutro Pet (500ml)</h3>
-            <img src="imagens/shampoo.jpg" alt="Frasco de shampoo neutro para banho de cães e gatos.">
-            <p>Fórmula de limpeza suave indicada para manutenção regular da pelagem de cães e gatos.</p>
-            <p>Preço: R$30,90</p>
-        </article>
-    </section>
-</main>      
-
-<footer>
-    <p>PetShop Patinhas do Sul - Telefone: (51) 3322-2233</p>
-    <p> Horário de funcionamento: Seg - Sáb das 07h às 18h.</p>
-    <nav>
-        <ul>
-            <li><a href="index.html">Página Inicial</a></li>
-            <li><a href="ajuda.html">Ajuda</a></li>
-        </ul>
+  <header class="container py-3 border-bottom">
+    <h1>É bom ter você aqui na Patinhas do Sul!</h1>
+    <nav aria-label="Navegação principal">
+      <ul class="nav nav-pills gap-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Página Inicial</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="produtos.html">Produtos</a></li>
+        <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link" href="ajuda.html">Ajuda</a></li>
+      </ul>
     </nav>
-</footer>
-    </body>
+  </header>
+
+  <main id="conteudo-principal" class="container my-4">
+    <!-- Seção Acessórios -->
+    <section class="mb-5" aria-labelledby="titulo-acessorios">
+      <h2 id="titulo-acessorios" class="mb-3">Acessórios</h2>
+      <div class="row g-4">
+        <article class="col-md-6">
+          <div class="card h-100 card-destaque p-3">
+            <img src="imagens/coleira.jpg" class="card-img-top img-produto mb-3" alt="Coleira peitoral em nylon azul ajustável com engate rápido para cães" />
+            <h3 class="h5">Coleira Peitoral Ajustável</h3>
+            <p>Peitoral ergonômico em nylon resistente com engate rápido para passeios diários.</p>
+            <p class="fw-bold mt-auto mb-0">Preço: R$ 69,90</p>
+          </div>
+        </article>
+
+        <article class="col-md-6">
+          <div class="card h-100 card-destaque p-3">
+            <img src="imagens/mordedor.jpg" class="card-img-top img-produto mb-3" alt="Brinquedo mordedor feito de corda de algodão trançada colorida para cães" />
+            <h3 class="h5">Brinquedo Mordedor Corda</h3>
+            <p>Corda trançada de algodão para entretenimento e auxílio na higiene bucal.</p>
+            <p class="fw-bold mt-auto mb-0">Preço: R$ 29,90</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção Rações -->
+    <section class="mb-5" aria-labelledby="titulo-racoes">
+      <h2 id="titulo-racoes" class="mb-3">Rações</h2>
+      <div class="row g-4">
+        <article class="col-md-6">
+          <div class="card h-100 card-destaque p-3">
+            <img src="imagens/dogfood.jpg" class="card-img-top img-produto mb-3" alt="Saco de 10,1 quilos de ração seca para cães adultos" />
+            <h3 class="h5">Ração Não Perecível Cães Adultos (10,1Kg)</h3>
+            <p>Alimento completo não perecível formulado para manutenção diária de cães adultos.</p>
+            <p class="fw-bold mt-auto mb-0">Preço: R$ 159,90</p>
+          </div>
+        </article>
+
+        <article class="col-md-6">
+          <div class="card h-100 card-destaque p-3">
+            <img src="imagens/gatofood.jpg" class="card-img-top img-produto mb-3" alt="Pacote de 3 quilos de ração seca para gatos adultos castrados" />
+            <h3 class="h5">Ração Gatos Adultos (3Kg)</h3>
+            <p>Alimento completo não perecível para gatos castrados.</p>
+            <p class="fw-bold mt-auto mb-0">Preço: R$ 79,90</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Seção Higiene e Limpeza -->
+    <section class="mb-4" aria-labelledby="titulo-higiene">
+      <h2 id="titulo-higiene" class="mb-3">Produtos de Higiene e Limpeza</h2>
+      <div class="row g-4">
+        <article class="col-md-6">
+          <div class="card h-100 card-destaque p-3">
+            <img src="imagens/tapete.jpg" class="card-img-top img-produto mb-3" alt="Pacote com 30 unidades de tapetes higiênicos absorventes brancos para pets" />
+            <h3 class="h5">Tapete Higiênico Absorvente (30 unidades)</h3>
+            <p>Tapetes descartáveis com barreiras antivazamento e alta absorção para ambientes internos.</p>
+            <p class="fw-bold mt-auto mb-0">Preço: R$ 55,50</p>
+          </div>
+        </article>
+
+        <article class="col-md-6">
+          <div class="card h-100 card-destaque p-3">
+            <img src="imagens/shampoo.jpg" class="card-img-top img-produto mb-3" alt="Frasco de 500 mililitros de shampoo neutro suave para banho de cães e gatos" />
+            <h3 class="h5">Shampoo Neutro Pet (500ml)</h3>
+            <p>Fórmula de limpeza suave indicada para manutenção regular da pelagem de cães e gatos.</p>
+            <p class="fw-bold mt-auto mb-0">Preço: R$ 30,90</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container py-3 border-top">
+    <p class="mb-1">PetShop Patinhas do Sul - Telefone: (51) 3322-2233</p>
+    <p class="mb-2">Horário de funcionamento: Seg - Sáb das 07h às 18h.</p>
+    <nav aria-label="Navegação do rodapé">
+      <ul class="nav gap-3">
+        <li class="nav-item"><a class="nav-link px-0" href="index.html">Página Inicial</a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="produtos.html">Produtos</a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="servicos.html">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="ajuda.html">Ajuda</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-qKXV1j0HvMUeCBQ+QVp7JcfGl760yU08IQ+GpUo5hlbpg51QRiuqHAJz8+BrxE/N"
+    crossorigin="anonymous"
+  ></script>
+</body>
 </html>

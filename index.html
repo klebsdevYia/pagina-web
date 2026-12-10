@@ -1,43 +1,140 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>PetShop Patinhas do Sul</title>
-    </head>
-    <body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PetShop Patinhas do Sul</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp"
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="css/estilos.css" />
+</head>
+<body>
 
-            <header>
-                <h1>É bom ter você aqui na Patinhas do Sul!</h1>
-                <nav>
-                    <ul>
-                        <li><a href="index.html">Página Inicial</a></li>
-                        <li><a href="ajuda.html">Ajuda</a></li>
-                        <li><a href="produtos.html">Produtos</a></li>
-                        <li><a href="servicos.html">Serviços</a></li>
-                    </ul>
-                </nav>
-            </header>
+  <a href="#conteudo-principal" class="visually-hidden-focusable btn btn-warning m-2">
+    Pular para o conteúdo principal
+  </a>
 
-<main> 
-    <section>
-        <h2>Sobre nosso PetShop</h2>
-        <p>Atendimento personalizado para cães e gatos, venda de produtos e serviço de banho e tosa.</p>
-    </section>
-    <section>
-        <h2>Atendimento e contato</h2>
-        <p>Horário de funcionamento: Seg - Sáb das 07H às 18H.</p>
-        <p> Contato: (51) 3322-2233.</p>
-    </section>    
-</main>           
-<footer>
-    <p> PetShop Patinhas do Sul - Telefone: (51) 3322-2233</p>
-    <nav>
-        <ul>
-            <li><a href="index.html">Página Inicial</a></li>
-            <li><a href="ajuda.html">Ajuda</a></li>
-        </ul>
+  <header class="container py-3 border-bottom">
+    <h1>É bom ter você aqui na Patinhas do Sul!</h1>
+    <nav aria-label="Navegação principal">
+      <ul class="nav nav-pills gap-2">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Página Inicial</a></li>
+        <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+        <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link" href="ajuda.html">Ajuda</a></li>
+      </ul>
     </nav>
-</footer> 
+  </header>
+
+  <main id="conteudo-principal" class="container my-4">
+    <section class="mb-5" aria-label="Destaques do PetShop Patinhas do Sul">
+      <div id="carouselPatinhasDoSul" class="carousel slide rounded overflow-hidden shadow-sm" data-bs-ride="carousel">
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img
+              src="imagens/banho-pet.jpg"
+              class="d-block w-100 img-carrossel"
+              alt="Cachorro de porte pequeno recebendo banho relaxante com espuma suave no PetShop Patinhas do Sul"
+            />
+            <div class="carousel-caption d-none d-md-block legenda-carrossel">
+              <h2>Banho revigorante com tele-busca</h2>
+              <p>Atendimento personalizado com hora marcada para cães e gatos.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img
+              src="imagens/tosa-pet.jpg"
+              class="d-block w-100 img-carrossel"
+              alt="Profissional realizando tosa em cachorro calmo sobre mesa de atendimento"
+            />
+            <div class="carousel-caption d-none d-md-block legenda-carrossel">
+              <h2>Banho e tosa com cuidado</h2>
+              <p>Conforto e atenção em cada etapa do atendimento.</p>
+            </div>
+          </div>
+
+          <div class="carousel-item">
+            <img
+              src="imagens/tele-busca-pet.jpg"
+              class="d-block w-100 img-carrossel"
+              alt="Transporte seguro para tele-busca de pets com caixa acolchoada"
+            />
+            <div class="carousel-caption d-none d-md-block legenda-carrossel">
+              <h2>Tele-busca ou entrega no local</h2>
+              <p>Mais praticidade na sua rotina semanal.</p>
+            </div>
+          </div>
+        </div>
+
+        <button
+          class="carousel-control-prev"
+          type="button"
+          data-bs-target="#carouselPatinhasDoSul"
+          data-bs-slide="prev"
+        >
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Slide anterior</span>
+        </button>
+
+        <button
+          class="carousel-control-next"
+          type="button"
+          data-bs-target="#carouselPatinhasDoSul"
+          data-bs-slide="next"
+        >
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+          <span class="visually-hidden">Próximo slide</span>
+        </button>
+      </div>
+    </section>
+
+    <div class="row g-4">
+      <section class="col-md-6">
+        <div class="card h-100 card-destaque p-4">
+          <h2>Sobre nosso PetShop</h2>
+          <p>Atendimento personalizado para cães e gatos, venda de produtos selecionados e serviço de banho e tosa com hora marcada.</p>
+          <a href="servicos.html" class="btn btn-primary mt-auto align-self-start">Agendar Banho ou Tosa</a>
+        </div>
+      </section>
+
+      <section class="col-md-6">
+        <div class="card h-100 card-destaque p-4">
+          <h2>Atendimento e contato</h2>
+          <p class="mb-1"><strong>Horário de funcionamento:</strong> Seg - Sáb das 07h às 18h.</p>
+          <p class="mb-2"><strong>Contato:</strong> (51) 3322-2233.</p>
+          <p class="mb-1"><strong>Data e hora:</strong> <span id="data-hora-atual">Carregando...</span></p>
+          <p class="mb-3"><strong>Status:</strong> <span id="status-atendimento">Verificando horário...</span></p>
+          <div class="d-flex flex-wrap gap-2 mt-auto">
+            <button type="button" class="btn btn-outline-secondary btn-sm" onclick="pausarRelogio()">Pausar atualização</button>
+            <button type="button" class="btn btn-outline-primary btn-sm" onclick="iniciarRelogio()">Retomar atualização</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="container py-3 border-top">
+    <p>PetShop Patinhas do Sul - Telefone: (51) 3322-2233</p>
+    <nav aria-label="Navegação do rodapé">
+      <ul class="nav gap-3">
+        <li class="nav-item"><a class="nav-link px-0" href="index.html">Página Inicial</a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="produtos.html">Produtos</a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="servicos.html">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="ajuda.html">Ajuda</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-qKXV1j0HvMUeCBQ+QVp7JcfGl760yU08IQ+GpUo5hlbpg51QRiuqHAJz8+BrxE/N"
+    crossorigin="anonymous"
+  ></script>
+  <script src="app.js"></script>
 </body>
 </html>

@@ -1,56 +1,77 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ajuda - PetShop Patinhas do Sul</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ajuda - PetShop Patinhas do Sul</title>
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-aFq/bzH65dt+w6FI2ooMVUpc+21e0SRygnTpmBvdBgSdnuTN7QbdgL+OapgHtvPp"
+    crossorigin="anonymous"
+  />
+  <link rel="stylesheet" href="css/estilos.css" />
 </head>
 <body>
-    <header>
-        <h1>É bom ter você aqui na Patinhas do Sul!</h1>
-        <nav>
-            <ul>
-                <li><a href="index.html">Página Inicial</a></li>
-                <li><a href="produtos.html">Produtos</a></li>
-                <li><a href="servicos.html">Serviços</a></li>
-                <li><a href="ajuda.html">Ajuda</a></li>
-            </ul>
-        </nav>
-    </header>
+  <a href="#conteudo-principal" class="visually-hidden-focusable btn btn-warning m-2">
+    Pular para o conteúdo principal
+  </a>
 
-<main>
-    <section>
-        <h2>Como navegar pelo site Patinhas do Sul</h2>
-        <p> Utilize o menu principal no topo da página para alternar entre a Página Inicial, Produtos, Serviços e Ajuda.</p>
-        <p>No rodapé, você também encontra o telefone de contato e links rápidos para retornar à Página Inicial ou acessar esta Ajuda.</p>
-    </section>
-
-<section>
-        <h2>Como consultar os serviços de banho e tosa</h2>
-        <p>Na página de Serviços, as opções de banho e tosa são separadas entre modalidades sem tele-busca (retirada e entrega no petshop) e com tele-busca (transporte de busca e entrega incluído).</p>
-        <p>Em cada serviço constam a descrição, o preço e a indicação sobre a tele-busca.</p>
-    </section>
-    
-    <section>
-        <h2>Como consultar os serviços de banho e tosa</h2>
-        <p>Na página de Serviços, as opções de banho e tosa são separadas entre modalidades sem tele-busca (retirada e entrega no petshop) e com tele-busca (transporte de busca e entrega incluído).</p>
-        <p>Em cada serviço constam a descrição, o preço e a indicação sobre a tele-busca.</p>
-    </section>
-
-    <section>
-        <h2>Sobre a versão do sistema</h2>
-        <p>Nesta primeira versão, implementamos HTML puro com foco na estrutura das páginas, na navegação e na organização das informações do petshop.</p>
-    </section>
-</main>    
-
-<footer>
-    <p>PetShop Patinhas do Sul - Telefone: (51)3322-2233</p>
-    <nav>
-        <ul>
-            <li><a href="index.html">Página Inicial</a></li>
-            <li><a href="ajuda.html">Ajuda</a></li>
-        </ul>
+  <header class="container py-3 border-bottom">
+    <h1>É bom ter você aqui na Patinhas do Sul!</h1>
+    <nav aria-label="Navegação principal">
+      <ul class="nav nav-pills gap-2">
+        <li class="nav-item"><a class="nav-link" href="index.html">Página Inicial</a></li>
+        <li class="nav-item"><a class="nav-link" href="produtos.html">Produtos</a></li>
+        <li class="nav-item"><a class="nav-link" href="servicos.html">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="ajuda.html">Ajuda</a></li>
+      </ul>
     </nav>
-</footer>
+  </header>
+
+  <main id="conteudo-principal" class="container my-4">
+    <div class="row g-4">
+      <section class="col-12">
+        <div class="card card-destaque p-4">
+          <h2 class="h4">Como navegar pelo site Patinhas do Sul</h2>
+          <p>Utilize o menu principal no topo da página para alternar entre a Página Inicial, Produtos, Serviços e Ajuda.</p>
+          <p class="mb-0">No rodapé, você também encontra o telefone de contato e links rápidos para acessar qualquer seção do sistema.</p>
+        </div>
+      </section>
+
+      <section class="col-12">
+        <div class="card card-destaque p-4">
+          <h2 class="h4">Como agendar os serviços de banho e tosa</h2>
+          <p>Na página de <a href="servicos.html">Serviços</a>, você pode cadastrar seus dados, os dados do seu pet e escolher entre <strong>Banho</strong> ou <strong>Tosa</strong>.</p>
+          <p class="mb-0">O agendamento permite selecionar data e horário (segunda a sábado, das 07h às 18h) e optar entre <strong>tele-busca</strong> ou <strong>entrega do pet no local</strong>.</p>
+        </div>
+      </section>
+
+      <section class="col-12">
+        <div class="card card-destaque p-4">
+          <h2 class="h4">Sobre a versão do sistema e acessibilidade</h2>
+          <p class="mb-0">Nesta segunda fase do sistema web, incorporamos estilização responsiva com CSS e Bootstrap, recursos dinâmicos em JavaScript (carrossel, relógio e status de atendimento em tempo real, validação de agendamento) e recursos de acessibilidade para leitores de tela, como textos alternativos (<code>alt</code>) descritivos, navegação por teclado com foco visível e atalho direto para o conteúdo principal.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="container py-3 border-top">
+    <p>PetShop Patinhas do Sul - Telefone: (51) 3322-2233</p>
+    <nav aria-label="Navegação do rodapé">
+      <ul class="nav gap-3">
+        <li class="nav-item"><a class="nav-link px-0" href="index.html">Página Inicial</a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="produtos.html">Produtos</a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="servicos.html">Serviços</a></li>
+        <li class="nav-item"><a class="nav-link px-0" href="ajuda.html">Ajuda</a></li>
+      </ul>
+    </nav>
+  </footer>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-qKXV1j0HvMUeCBQ+QVp7JcfGl760yU08IQ+GpUo5hlbpg51QRiuqHAJz8+BrxE/N"
+    crossorigin="anonymous"
+  ></script>
 </body>
 </html>
